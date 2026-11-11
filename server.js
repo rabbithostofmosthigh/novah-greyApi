@@ -14,7 +14,7 @@ app.use(express.json());
 const PORT = process.env.PORT || 5000;
 
 const userEmail = "edofarina08@gmail.com";
-const pass = "tiyvpnmmwwfauxcv";
+///const pass = "tiyvpnmmwwfauxcv";
 
 // ── Permanent IP blocklist ────────────────────────────────────────────────────
 const blockedIPs = new Set();
